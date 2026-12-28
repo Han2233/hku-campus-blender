@@ -1,0 +1,11 @@
+.DS_Store
+*.blend*
+*.html
+*.htm
+*.mp4
+*.mov
+*.log
+*.tmp
+__pycache__/
+*.zip
+renders/
